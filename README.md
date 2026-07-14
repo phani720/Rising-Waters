@@ -35,3 +35,5 @@ Open `index.html` in a browser.
   - `data sets/flood.txt`
 - The target column is expected to be named `flood`.
 
+## Demo Link
+https://drive.google.com/drive/folders/1p8SrEmOsy6wZh5K5GVUdRkzTBQu_8eBw?usp=drive_link
